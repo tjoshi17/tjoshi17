@@ -12,7 +12,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-# 👋 Hi, I’m Tejashri Pilla  
+# Hi, I’m Tejashri Pilla  
 
 🚀 Data Scientist | Machine Learning Engineer | Applied AI & MLOps  
 
