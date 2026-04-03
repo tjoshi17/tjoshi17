@@ -112,6 +112,33 @@ With 15+ years of enterprise engineering experience (Azure, DevOps, CI/CD), I br
 
 ---
 
+## 🔹 Credit Card Fraud Detection System
+- Built a machine learning model to detect fraudulent transactions using historical transaction data
+- Performed data preprocessing, feature engineering, and handling of imbalanced datasets
+- Applied classification algorithms to distinguish between fraudulent and legitimate transactions
+- Evaluated model performance using precision, recall, and F1-score (important for fraud detection use cases)
+- Demonstrated real-world financial risk detection using supervised learning
+
+---
+
+## 🔹 Fake News Detection (NLP – Word2Vec)
+- Developed a semantic classification model to detect fake vs real news articles
+- Used Word2Vec embeddings to capture contextual and semantic relationships in text data
+- Performed text preprocessing including tokenization, stopword removal, and vectorization
+- Applied machine learning models for text classification
+- Demonstrated practical NLP pipeline for misinformation detection
+
+---
+
+## 🔹 Named Entity Recognition (NER – CRF)
+- Built a Named Entity Recognition model using Conditional Random Fields (CRF)
+- Extracted key entities (ingredients, quantities, etc.) from recipe dataset
+- Applied sequence labeling techniques for structured information extraction
+- Demonstrated understanding of sequence models and feature-based NLP approaches
+- Showcased real-world NLP use case for information extraction
+
+---
+
 ## 🔹 Real-Time Data Pipeline (Kafka + PostgreSQL)
 - Designed streaming pipeline for real-time data ingestion
 - Integrated Kafka producers/consumers with PostgreSQL
